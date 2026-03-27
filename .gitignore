@@ -1,0 +1,25 @@
+# Build folders
+bin/
+obj/
+
+# IDE files (VS Code, JetBrains IDEs)
+.vscode/
+.idea/
+.dotnet/
+.nuget/
+
+# Environment files
+.env
+appsettings*.json
+!appsettings.Example.json
+
+# Log files
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+#vs directory
+.vs/
